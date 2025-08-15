@@ -1,0 +1,1 @@
+export default function TeamPage(){return(<section><h1>Команда</h1><div className='panel'>Совместное планирование рейда — заглушка (шеринг маркеров через WS)</div></section>);}

@@ -1,0 +1,16 @@
+{
+  "name": "eft-mega",
+  "private": true,
+  "workspaces": [
+    "services/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run -w services/api-core start:dev & npm run -w services/realtime start:dev & npm run -w services/notify start:dev & npm run -w apps/web dev",
+    "build": "npm -w services/api-core run build && npm -w services/realtime run build && npm -w services/notify run build && npm -w apps/web run build",
+    "start": "npm -w services/api-core run start:prod & npm -w services/realtime run start:prod & npm -w services/notify run start:prod & npm -w apps/web start"
+  }
+}

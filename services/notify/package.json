@@ -1,0 +1,15 @@
+{
+  "name": "notify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "start:dev": "node src/index.js",
+    "build": "echo 'noop'"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "web-push": "^3.6.7"
+  }
+}
